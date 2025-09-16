@@ -1,0 +1,4 @@
+name: randomItemInBlock
+version: '1.0-SNAPSHOT'
+main: taewookim.randomItemInBlock.RandomItemInBlock
+api-version: '1.21'
